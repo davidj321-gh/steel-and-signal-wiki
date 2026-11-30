@@ -1,6 +1,6 @@
 ---
 title: Processor
-parent: items
+parent: Items
 ---
 
 # Processor
