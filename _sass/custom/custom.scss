@@ -5,3 +5,49 @@
   max-width: none !important;
   margin-left: 260px !important;
 }
+
+.infobox {
+  float: right;
+  width: 280px;
+  margin: 0 0 20px 24px;
+  padding: 16px;
+  background-color: #27262b;
+  border: 1px solid #44434d;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.infobox h3 {
+  margin: 0 0 12px 0 !important;
+  padding-bottom: 8px;
+  text-align: center;
+  border-bottom: 1px solid #44434d;
+  color: #7253ed;
+}
+
+.infobox img {
+  display: block;
+  margin: 0 auto 12px auto;
+  max-width: 140px;
+  border-radius: 6px;
+}
+
+.infobox table {
+  width: 100%;
+  margin: 0 !important;
+  display: table !important;
+}
+
+.infobox td {
+  padding: 6px 8px !important;
+  border-top: 1px solid #35343c !important;
+}
+
+/* Stacks nicely at the top on mobile screens */
+@media (max-width: 768px) {
+  .infobox {
+    float: none;
+    width: 100%;
+    margin: 0 0 20px 0;
+  }
+}
