@@ -1,6 +1,7 @@
 ---
 title: Processor
 parent: Items
+has_toc: false
 ---
 
 # Processor
